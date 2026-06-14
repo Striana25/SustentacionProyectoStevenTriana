@@ -1,0 +1,123 @@
+:root {
+    --midnight-blue: #1e293b;
+    --dark-blue-hover: #0f172a;
+    --light-bg: #f8fafc;
+    --text-main: #334155;
+    --primary: #2563eb;
+    --success: #16a34a;
+    --warning: #eab308;
+    --danger: #dc2626;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--light-bg);
+    color: var(--text-main);
+}
+
+/* Layout del Dashboard */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background-color: var(--midnight-blue);
+    color: white;
+    padding: 20px 0;
+}
+
+.sidebar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #334155;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.sidebar-menu li a {
+    display: block;
+    padding: 12px 20px;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar-menu li a:hover {
+    background-color: var(--dark-blue-hover);
+    color: white;
+}
+
+.main-content {
+    flex-1: 1;
+    padding: 30px;
+}
+
+/* Tablas y Badges */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.table th, .table td {
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.badge-danger {
+    background-color: var(--danger);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.tag-low {
+    background-color: #fef2f2;
+    color: var(--danger);
+    border: 1px solid #fca5a5;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* Botones Estándar */
+.btn { padding: 8px 14px; border: none; border-radius: 4px; cursor: pointer; font-weight: 500; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-success { background: var(--success); color: white; }
+.btn-warning { background: var(--warning); color: black; }
+.btn-danger { background: var(--danger); color: white; }
+
+/* Toasts de Notificación */
+.toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 25px;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3);
+    animation: slideIn 0.5s ease-out forwards;
+}
+.id-success { background-color: var(--success); }
+.id-error { background-color: var(--danger); }
+
+@keyframes slideIn {
+    from { transform: translateX(120%); }
+    to { transform: translateX(0); }
+}
